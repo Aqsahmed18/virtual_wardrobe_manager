@@ -52,7 +52,7 @@ The score breakdown is also exposed to the UI so users can see why an outfit rec
 ### My Wardrobe
 
 ![My Wardrobe](docs/screenshots/My-Wardrobe-Before.jpeg)
-
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
 ### Outfit Ideas
 
 ![Outfit Ideas](docs/screenshots/2Outfit%20Ideas.jpeg)
