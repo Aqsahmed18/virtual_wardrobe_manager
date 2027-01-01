@@ -51,23 +51,32 @@ The score breakdown is also exposed to the UI so users can see why an outfit rec
 
 ### My Wardrobe
 
-![My Wardrobe](docs/screenshots/My-Wardrobe-Before.jpeg)
+![My Wardrobe]
 <img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
 ### Outfit Ideas
 
 ![Outfit Ideas](docs/screenshots/2Outfit%20Ideas.jpeg)
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
 
 ### AI Outfit Suggestions
 
 ![AI Outfit Suggestions](docs/screenshots/3Ai%20Outfit%20Suggestions.jpeg)
+<img src="docs/screenshots/AI-Outfit-Suggestions-Before.jpeg" alt="AI Outfit Suggestions Before" width="400">
+<img src="docs/screenshots/AI-Outfit-Suggestions-After.jpeg" alt="AI Outfit Suggestions After" width="400">
+<img src="docs/screenshots/AI-Outfit-Suggestions-After-2.jpeg" alt="AI Outfit Suggestions After" width="400">
 
 ### Categories
 
 ![Categories](docs/screenshots/4Categories.jpeg)
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="Categories Before" width="400">
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="Categories " width="400">
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="Categories " width="400">
 
 ### Profile
 
 ![Profile](docs/screenshots/5My%20Profile.jpeg)
+<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
 
 ## 🏗 Architecture
 
