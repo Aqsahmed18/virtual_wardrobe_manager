@@ -55,8 +55,8 @@ The score breakdown is also exposed to the UI so users can see why an outfit rec
 
 ### Outfit Ideas
 
-<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
-<img src="docs/screenshots/My-Wardrobe-Before.jpeg" alt="My Wardrobe" width="400">
+<img src="docs/screenshots/Outfit-Ideas-Before.jpeg" alt="Outfit Ideas Before" width="400">
+<img src="docs/screenshots/Outfit-Ideas-After.jpeg" alt="Outfit Ideas After" width="400">
 
 ### AI Outfit Suggestions
 
